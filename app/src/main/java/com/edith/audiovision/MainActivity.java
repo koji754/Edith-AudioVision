@@ -21,17 +21,27 @@ public class MainActivity extends Activity {
         TextView titulo = new TextView(this);
         titulo.setText("EDITH AUDIOVISION");
         titulo.setTextColor(Color.CYAN);
-        titulo.setTextSize(28);
+        titulo.setTextSize(26);
         titulo.setGravity(Gravity.CENTER);
 
         TextView status = new TextView(this);
-        status.setText("SISTEMA INICIALIZADO");
+        status.setText("SISTEMA DE ÁUDIO ATIVO");
         status.setTextColor(Color.WHITE);
-        status.setTextSize(16);
+        status.setTextSize(14);
         status.setGravity(Gravity.CENTER);
+
+        AudioVisualizerView visualizador =
+                new AudioVisualizerView(this);
+
+        LinearLayout.LayoutParams parametros =
+                new LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        350
+                );
 
         tela.addView(titulo);
         tela.addView(status);
+        tela.addView(visualizador, parametros);
 
         setContentView(tela);
     }
