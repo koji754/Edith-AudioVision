@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -5,8 +6,8 @@
 
     <application
         android:allowBackup="true"
-        android:label="Edith AudioVision"
-        android:theme="android:theme="@style/EdithTheme"
+        android:label="@string/app_name"
+        android:theme="@style/EdithTheme"
         android:usesCleartextTraffic="false">
 
         <activity
