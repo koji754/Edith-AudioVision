@@ -1,3 +1,4 @@
+
 name: Edith AudioVision Build
 
 on:
@@ -35,9 +36,10 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build APK
-        run: gradle assembleDebug
+        run: gradle assembleDebug --stacktrace --info
 
       - name: Upload APK
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: Edith-AudioVision-APK
